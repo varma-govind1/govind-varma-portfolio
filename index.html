@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Govind Varma - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="light-mode">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Govind Varma</div>
+            <ul class="nav-menu">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <span class="theme-icon sun-icon">☀️</span>
+                <span class="theme-icon moon-icon">🌙</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="profile-image-container">
+                    <img src="1516989360917.jpg" alt="Govind Varma" class="profile-image">
+                </div>
+                <h1 class="hero-title">Govind Varma</h1>
+                <p class="hero-subtitle">Experienced Professional | 11+ Years of Excellence</p>
+                <p class="hero-description">Passionate about delivering innovative solutions and driving business growth through technology and strategic thinking.</p>
+                <button class="cta-button" id="contactBtn">Get In Touch</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>With over 11 years of professional experience, I have developed expertise in delivering high-quality solutions across various domains. I am dedicated to continuous learning and staying updated with the latest industry trends and technologies.</p>
+                <p>My approach combines technical excellence with strategic thinking, enabling me to tackle complex challenges and deliver results that exceed expectations.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Technical Skills</h3>
+                    <p>Software Development, System Architecture, Database Management</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Leadership</h3>
+                    <p>Team Management, Project Leadership, Strategic Planning</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Business Acumen</h3>
+                    <p>Client Relations, Business Analysis, Process Optimization</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="experience-timeline">
+                <div class="experience-item">
+                    <h3>Senior Professional</h3>
+                    <p class="experience-company">Various Organizations</p>
+                    <p class="experience-period">2013 - Present</p>
+                    <p>Leading and contributing to multiple high-impact projects, driving innovation and delivering exceptional results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image-container">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=600&fit=crop" alt="Enterprise Solution Platform" class="project-image">
+                    </div>
+                    <div class="project-content">
+                        <h3>Enterprise Solution Platform</h3>
+                        <p>A comprehensive enterprise-level solution that streamlined business processes and improved operational efficiency by 40%. Built with modern technologies and scalable architecture.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Enterprise Architecture</span>
+                            <span class="tech-tag">Cloud Computing</span>
+                            <span class="tech-tag">API Development</span>
+                        </div>
+                        <button class="project-button" data-project="1">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image-container">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop" alt="Data Analytics Dashboard" class="project-image">
+                    </div>
+                    <div class="project-content">
+                        <h3>Data Analytics Dashboard</h3>
+                        <p>Developed an advanced analytics dashboard that provided real-time insights and data visualization, enabling data-driven decision making for stakeholders across the organization.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Data Analytics</span>
+                            <span class="tech-tag">Visualization</span>
+                            <span class="tech-tag">Real-time Processing</span>
+                        </div>
+                        <button class="project-button" data-project="2">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image-container">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&h=600&fit=crop" alt="Mobile-First Application" class="project-image">
+                    </div>
+                    <div class="project-content">
+                        <h3>Mobile-First Application</h3>
+                        <p>Created a responsive, mobile-first application that enhanced user engagement and accessibility. The solution achieved high user satisfaction ratings and significant adoption rates.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Mobile Development</span>
+                            <span class="tech-tag">UX/UI Design</span>
+                            <span class="tech-tag">Responsive Design</span>
+                        </div>
+                        <button class="project-button" data-project="3">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <p>I'm always open to discussing new opportunities, innovative projects, or potential collaborations.</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <strong>Email:</strong> <span id="emailDisplay">govind.varma@example.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <strong>LinkedIn:</strong> <span>linkedin.com/in/govindvarma</span>
+                    </div>
+                </div>
+                <button class="cta-button" id="copyEmailBtn">Copy Email</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Govind Varma. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Modal for Project Details -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
